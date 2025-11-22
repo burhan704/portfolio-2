@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Burhan's Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md fixed w-full z-10">
+    <div class="container mx-auto flex justify-between items-center p-4">
+      <a href="#" class="font-bold text-xl">Burhan</a>
+      <ul class="hidden md:flex space-x-6">
+        <li><a href="#home" class="hover:text-blue-500">Home</a></li>
+        <li><a href="#about" class="hover:text-blue-500">About</a></li>
+        <li><a href="#projects" class="hover:text-blue-500">Projects</a></li>
+        <li><a href="#contact" class="hover:text-blue-500">Contact</a></li>
+      </ul>
+      <div class="md:hidden">
+        <button id="menu-btn" class="focus:outline-none">&#9776;</button>
+      </div>
+    </div>
+    <ul id="mobile-menu" class="hidden flex-col p-4 bg-white md:hidden">
+      <li><a href="#home" class="block py-2">Home</a></li>
+      <li><a href="#about" class="block py-2">About</a></li>
+      <li><a href="#projects" class="block py-2">Projects</a></li>
+      <li><a href="#contact" class="block py-2">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="h-screen flex flex-col justify-center items-center bg-blue-100">
+    <h1 class="text-4xl md:text-6xl font-bold mb-4 text-center">Hi, I'm Burhan</h1>
+    <p class="text-lg md:text-2xl mb-6 text-center">Frontend Developer | Freelancer</p>
+    <a href="#projects" class="bg-blue-500 text-white px-6 py-3 rounded hover:bg-blue-600 transition">See My Work</a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 bg-white">
+    <div class="container mx-auto text-center md:text-left px-4">
+      <h2 class="text-3xl font-bold mb-6">About Me</h2>
+      <p class="text-lg md:text-xl max-w-3xl mx-auto md:mx-0">
+        I am a passionate beginner frontend developer. I know HTML, CSS, JavaScript, Tailwind CSS, and learning React. I am eager to work on freelancing projects and build real-world applications.
+      </p>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-20 bg-gray-50">
+    <div class="container mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold mb-10">My Projects</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white p-6 shadow-md rounded hover:scale-105 transition">
+          <h3 class="font-bold text-xl mb-2">Portfolio Website</h3>
+          <p class="mb-4">My first personal portfolio showcasing my skills and projects.</p>
+          <a href="#" class="text-blue-500 hover:underline">Live Demo</a>
+        </div>
+        <div class="bg-white p-6 shadow-md rounded hover:scale-105 transition">
+          <h3 class="font-bold text-xl mb-2">To-Do App</h3>
+          <p class="mb-4">Simple JavaScript To-Do app with local storage functionality.</p>
+          <a href="#" class="text-blue-500 hover:underline">Live Demo</a>
+        </div>
+        <div class="bg-white p-6 shadow-md rounded hover:scale-105 transition">
+          <h3 class="font-bold text-xl mb-2">Calculator</h3>
+          <p class="mb-4">A responsive JS calculator for basic arithmetic operations.</p>
+          <a href="#" class="text-blue-500 hover:underline">Live Demo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 bg-white">
+    <div class="container mx-auto px-4 text-center md:text-left">
+      <h2 class="text-3xl font-bold mb-6">Contact Me</h2>
+      <p class="mb-6">Feel free to reach out for freelancing projects or collaborations.</p>
+      <form class="max-w-lg mx-auto md:mx-0">
+        <input type="text" placeholder="Name" class="w-full p-3 mb-4 border rounded">
+        <input type="email" placeholder="Email" class="w-full p-3 mb-4 border rounded">
+        <textarea placeholder="Message" class="w-full p-3 mb-4 border rounded h-32"></textarea>
+        <button type="submit" class="bg-blue-500 text-white px-6 py-3 rounded hover:bg-blue-600 transition">Send</button>
+      </form>
+      <div class="mt-6">
+        <a href="https://github.com/burhan704" class="text-blue-500 hover:underline mr-4">GitHub</a>
+        <a href="https://linkedin.com/in/username" class="text-blue-500 hover:underline">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-6 text-center">
+    &copy; 2025 Burhan. All rights reserved.
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const btn = document.getElementById('menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    btn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+    });
+  </script>
+
+</body>
+</html>
